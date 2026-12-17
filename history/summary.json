@@ -48,15 +48,15 @@
     "url": "195.228.75.155",
     "icon": "https://cdn.bsidesbud.com/static/favicon/cropped-favicon-32x32.png",
     "slug": "hacktivity-tickets-email-server",
-    "status": "down",
+    "status": "up",
     "uptime": "99.37%",
-    "uptimeDay": "86.93%",
-    "uptimeWeek": "73.35%",
-    "uptimeMonth": "87.62%",
-    "uptimeYear": "98.89%",
+    "uptimeDay": "87.26%",
+    "uptimeWeek": "73.18%",
+    "uptimeMonth": "87.59%",
+    "uptimeYear": "98.88%",
     "time": 130,
-    "timeDay": 145,
-    "timeWeek": 118,
+    "timeDay": 133,
+    "timeWeek": 117,
     "timeMonth": 121,
     "timeYear": 131,
     "dailyMinutesDown": {
@@ -76,7 +76,7 @@
       "2026-12-15": 1223,
       "2026-12-14": 459,
       "2026-12-16": 367,
-      "2026-12-17": 5
+      "2026-12-17": 22
     }
   },
   {
@@ -165,7 +165,7 @@
     "timeMonth": 0,
     "timeYear": 0,
     "dailyMinutesDown": {
-      "2026-12-17": 184,
+      "2026-12-17": 205,
       "2026-12-16": 1440,
       "2026-12-15": 1440,
       "2026-12-14": 1440,
@@ -549,7 +549,7 @@
     "timeMonth": 0,
     "timeYear": 0,
     "dailyMinutesDown": {
-      "2026-12-17": 184,
+      "2026-12-17": 205,
       "2026-12-16": 1440,
       "2026-12-15": 1440,
       "2026-12-14": 1440,

@@ -12,7 +12,7 @@
     "uptimeYear": "99.60%",
     "time": 1746,
     "timeDay": 1328,
-    "timeWeek": 1369,
+    "timeWeek": 1368,
     "timeMonth": 1365,
     "timeYear": 1823,
     "dailyMinutesDown": {
@@ -37,7 +37,7 @@
     "uptimeYear": "99.97%",
     "time": 603,
     "timeDay": 567,
-    "timeWeek": 601,
+    "timeWeek": 610,
     "timeMonth": 534,
     "timeYear": 591,
     "dailyMinutesDown": {
@@ -49,16 +49,16 @@
     "url": "195.228.75.155",
     "icon": "https://cdn.bsidesbud.com/static/favicon/cropped-favicon-32x32.png",
     "slug": "hacktivity-tickets-email-server",
-    "status": "up",
+    "status": "down",
     "uptime": "99.27%",
-    "uptimeDay": "79.15%",
-    "uptimeWeek": "76.62%",
-    "uptimeMonth": "85.76%",
+    "uptimeDay": "78.81%",
+    "uptimeWeek": "81.77%",
+    "uptimeMonth": "86.70%",
     "uptimeYear": "98.68%",
     "time": 130,
     "timeDay": 129,
-    "timeWeek": 125,
-    "timeMonth": 121,
+    "timeWeek": 127,
+    "timeMonth": 120,
     "timeYear": 131,
     "dailyMinutesDown": {
       "2026-11-15": 431,
@@ -81,7 +81,7 @@
       "2026-12-18": 389,
       "2026-12-19": 180,
       "2026-12-20": 175,
-      "2026-12-22": 173,
+      "2026-12-22": 178,
       "2026-12-21": 127
     }
   },
@@ -98,7 +98,7 @@
     "uptimeYear": "99.67%",
     "time": 250,
     "timeDay": 107,
-    "timeWeek": 303,
+    "timeWeek": 253,
     "timeMonth": 279,
     "timeYear": 268,
     "dailyMinutesDown": {
@@ -120,7 +120,7 @@
     "uptimeYear": "99.64%",
     "time": 1560,
     "timeDay": 1131,
-    "timeWeek": 1248,
+    "timeWeek": 1223,
     "timeMonth": 1243,
     "timeYear": 1579,
     "dailyMinutesDown": {
@@ -145,7 +145,7 @@
     "uptimeYear": "99.67%",
     "time": 535,
     "timeDay": 548,
-    "timeWeek": 566,
+    "timeWeek": 560,
     "timeMonth": 489,
     "timeYear": 545,
     "dailyMinutesDown": {
@@ -170,7 +170,7 @@
     "timeMonth": 0,
     "timeYear": 0,
     "dailyMinutesDown": {
-      "2026-12-22": 298,
+      "2026-12-22": 1041,
       "2026-12-21": 1440,
       "2026-12-20": 1440,
       "2026-12-19": 1440,
@@ -543,7 +543,7 @@
     "icon": "https://cdn.bsidesbud.com/static/favicon/dbfavicon.ico",
     "slug": "b-sides-bud-legacy-server",
     "status": "down",
-    "uptime": "42.70%",
+    "uptime": "42.67%",
     "uptimeDay": "0.00%",
     "uptimeWeek": "0.00%",
     "uptimeMonth": "1.38%",
@@ -554,7 +554,7 @@
     "timeMonth": 0,
     "timeYear": 0,
     "dailyMinutesDown": {
-      "2026-12-22": 298,
+      "2026-12-22": 1041,
       "2026-12-21": 1440,
       "2026-12-20": 1440,
       "2026-12-19": 1440,

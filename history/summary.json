@@ -53,7 +53,7 @@
     "slug": "hacktivity-tickets-email-server",
     "status": "up",
     "uptime": "99.15%",
-    "uptimeDay": "39.00%",
+    "uptimeDay": "42.52%",
     "uptimeWeek": "86.73%",
     "uptimeMonth": "84.42%",
     "uptimeYear": "98.43%",
@@ -175,7 +175,7 @@
     "timeMonth": 0,
     "timeYear": 0,
     "dailyMinutesDown": {
-      "2026-12-29": 274,
+      "2026-12-29": 325,
       "2026-12-28": 1440,
       "2026-12-27": 1440,
       "2026-12-26": 1440,
@@ -559,7 +559,7 @@
     "timeMonth": 0,
     "timeYear": 0,
     "dailyMinutesDown": {
-      "2026-12-29": 274,
+      "2026-12-29": 325,
       "2026-12-28": 1440,
       "2026-12-27": 1440,
       "2026-12-26": 1440,
